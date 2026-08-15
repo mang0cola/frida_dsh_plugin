@@ -1,0 +1,8 @@
+node_modules/
+lib/
+coverage/
+*.tgz
+.DS_Store
+
+# Machine-local integration overlay containing absolute paths.
+cordis.device-test.yml

@@ -1,0 +1,9 @@
+- insert:
+    - id: frida-runtime
+      name: frida-dsh-plugin
+      config:
+        capabilityProfile: discovery
+    - id: frida-tools
+      name: frida-dsh-plugin/tools
+    - id: frida-policy
+      name: frida-dsh-plugin/policy

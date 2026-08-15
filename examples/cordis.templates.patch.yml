@@ -1,0 +1,21 @@
+- id: frida-runtime
+  config:
+    backend: node
+    pythonExecutable: python3
+    capabilityProfile: templates
+    approvalMode: ask
+    devices:
+      - alias: usb
+        kind: usb
+        timeoutMs: 10000
+    defaultDevice: usb
+    targetAllowlist:
+      - 'com.example.*'
+      - 'Example App'
+    allowKill: false
+    operationTimeoutMs: 30000
+    maxSessions: 4
+    maxScriptsPerSession: 4
+    maxScriptBytes: 262144
+    eventBufferSize: 1000
+    maxEventDataBytes: 65536

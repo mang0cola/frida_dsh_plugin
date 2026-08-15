@@ -1,0 +1,22 @@
+- id: frida-runtime
+  config:
+    backend: node
+    pythonExecutable: python3
+    capabilityProfile: full
+    approvalMode: ask
+    devices:
+      - alias: lab-android
+        kind: remote
+        address: '10.20.0.15:27042'
+        tokenEnv: FRIDA_LAB_TOKEN
+        keepaliveInterval: 30
+    defaultDevice: lab-android
+    targetAllowlist:
+      - 'com.example.app'
+    allowKill: false
+    operationTimeoutMs: 30000
+    maxSessions: 4
+    maxScriptsPerSession: 4
+    maxScriptBytes: 262144
+    eventBufferSize: 1000
+    maxEventDataBytes: 65536
